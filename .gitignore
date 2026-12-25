@@ -1,0 +1,9 @@
+**/data/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.build/
+.ruff_cache/
+*.log
+.idea/
