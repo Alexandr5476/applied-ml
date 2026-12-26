@@ -1,0 +1,1322 @@
+{
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "workers": 5,
+  "batch_size": 1,
+  "requests": [
+    {
+      "start": "2026-12-26T06:17:51.058734+00:00",
+      "seconds": 7.335,
+      "answers": {
+        "video_01": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 1,
+          "F02": 1,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16809,
+        "cached_input_tokens": 12160,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 118,
+        "reasoning_output_tokens": 50
+      },
+      "prompt_hash": "3d94ad96913560cd1fd4b564752c7781347916bb7253f33e6bc533bd5a0a7c85"
+    },
+    {
+      "start": "2026-12-26T06:17:51.058734+00:00",
+      "seconds": 7.969,
+      "answers": {
+        "video_02": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 16432,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 160,
+        "reasoning_output_tokens": 92
+      },
+      "prompt_hash": "6af8faf9ae8f93460a3bea0f40e0d83b45dc91e907177714a7dac419ad40620d"
+    },
+    {
+      "start": "2026-12-26T06:17:51.058734+00:00",
+      "seconds": 7.453,
+      "answers": {
+        "video_03": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 1,
+          "F02": 1,
+          "H02": 1,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 17039,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 121,
+        "reasoning_output_tokens": 53
+      },
+      "prompt_hash": "01c922ffe520efb2220df7c3696b2520c48d450c289d2dc8d6f2b45024c8081b"
+    },
+    {
+      "start": "2026-12-26T06:17:51.056200+00:00",
+      "seconds": 8.032,
+      "answers": {
+        "video_04": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 3,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 16647,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 144,
+        "reasoning_output_tokens": 76
+      },
+      "prompt_hash": "f1360f45f70106bb25e877aeecfd9f315d828111a3a3a8645a8cabc748882884"
+    },
+    {
+      "start": "2026-12-26T06:17:51.058734+00:00",
+      "seconds": 9.131,
+      "answers": {
+        "video_05": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 3,
+          "F02": 1,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 17091,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 213,
+        "reasoning_output_tokens": 145
+      },
+      "prompt_hash": "87120c862e2eb95e860c5eddb41fbaa3ca6d0dbfc4751f644176a2df2cfcc9f0"
+    },
+    {
+      "start": "2026-12-26T06:18:00.258764+00:00",
+      "seconds": 12.087,
+      "answers": {
+        "video_06": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 14486,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 247,
+        "reasoning_output_tokens": 179
+      },
+      "prompt_hash": "d407d12648c197e5a1febf6b300276ecafcacdefd4364fe5e881a259566e9536"
+    },
+    {
+      "start": "2026-12-26T06:18:00.259380+00:00",
+      "seconds": 11.074,
+      "answers": {
+        "video_07": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 14536,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 197,
+        "reasoning_output_tokens": 129
+      },
+      "prompt_hash": "1c5d182b968c15355c34551be77fbb59c7283139b9d7052d4a89e5f95a74436c"
+    },
+    {
+      "start": "2026-12-26T06:18:00.254161+00:00",
+      "seconds": 10.157,
+      "answers": {
+        "video_08": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 1,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 13710,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 155,
+        "reasoning_output_tokens": 87
+      },
+      "prompt_hash": "6fbc86b4f910bb55f1b76bb6508184a03669c0f32e96b33f537fd75ff3788af2"
+    },
+    {
+      "start": "2026-12-26T06:18:00.258248+00:00",
+      "seconds": 11.353,
+      "answers": {
+        "video_09": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 14340,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_output_tokens": 72
+      },
+      "prompt_hash": "d8ba2016342072f1e85a17f60456c7166505bce99818ee6fa45b3120f1aa7f05"
+    },
+    {
+      "start": "2026-12-26T06:18:00.257690+00:00",
+      "seconds": 9.451,
+      "answers": {
+        "video_10": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 14223,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 114,
+        "reasoning_output_tokens": 46
+      },
+      "prompt_hash": "ae864af1c89ca39067721df06b466aac2c57dc623d81e1f2fc297a607f4d1e82"
+    },
+    {
+      "start": "2026-12-26T06:18:09.724611+00:00",
+      "seconds": 11.608,
+      "answers": {
+        "video_11": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 1,
+          "V04": 2
+        }
+      },
+      "usage": {
+        "input_tokens": 16720,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 296,
+        "reasoning_output_tokens": 228
+      },
+      "prompt_hash": "37b7031a552b9a9617c24374b3d4182ce54ba2383448e3e12802619c2a768866"
+    },
+    {
+      "start": "2026-12-26T06:18:10.434932+00:00",
+      "seconds": 6.446,
+      "answers": {
+        "video_12": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16501,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 91,
+        "reasoning_output_tokens": 23
+      },
+      "prompt_hash": "5b436c4bc6f0f9296f44b0e5b10c9c6d5065c2b55ac8b1be5ac7302f81776a18"
+    },
+    {
+      "start": "2026-12-26T06:18:11.349216+00:00",
+      "seconds": 6.774,
+      "answers": {
+        "video_13": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16632,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 115,
+        "reasoning_output_tokens": 47
+      },
+      "prompt_hash": "a96c562765f475fb88b687dc61f98d78eaeb9dd1a879d88fa2ae2aaa444a322e"
+    },
+    {
+      "start": "2026-12-26T06:18:11.627879+00:00",
+      "seconds": 7.938,
+      "answers": {
+        "video_14": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16732,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 121,
+        "reasoning_output_tokens": 53
+      },
+      "prompt_hash": "a2272b6f8368d89cc72167a1bfbdc17f54f75914747eed4a98476f7a416f108d"
+    },
+    {
+      "start": "2026-12-26T06:18:12.359037+00:00",
+      "seconds": 7.113,
+      "answers": {
+        "video_15": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 0,
+          "V04": 2
+        }
+      },
+      "usage": {
+        "input_tokens": 16611,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_output_tokens": 72
+      },
+      "prompt_hash": "68467adca230b04a2a352acb50a0b467ace9360255ea5eec78a9854ddd15f147"
+    },
+    {
+      "start": "2026-12-26T06:18:16.901157+00:00",
+      "seconds": 8.027,
+      "answers": {
+        "video_16": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 16944,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 144,
+        "reasoning_output_tokens": 76
+      },
+      "prompt_hash": "820b1fdaeacc913ee1443517eb102040720aa100a637f56323b6c0ea2f3d4260"
+    },
+    {
+      "start": "2026-12-26T06:18:18.141303+00:00",
+      "seconds": 8.628,
+      "answers": {
+        "video_17": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16925,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 139,
+        "reasoning_output_tokens": 71
+      },
+      "prompt_hash": "35b5f187c6da1527c6bc390229ad149bc6ab302ed8de1d948878bd2cb4fdb28d"
+    },
+    {
+      "start": "2026-12-26T06:18:19.483054+00:00",
+      "seconds": 9.117,
+      "answers": {
+        "video_18": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16525,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 190,
+        "reasoning_output_tokens": 122
+      },
+      "prompt_hash": "bfcf730ab6e1b87d3ae4887d55edb22025eb88b865732d6cb82f057bf1ee1d00"
+    },
+    {
+      "start": "2026-12-26T06:18:19.578824+00:00",
+      "seconds": 7.892,
+      "answers": {
+        "video_19": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16942,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 157,
+        "reasoning_output_tokens": 89
+      },
+      "prompt_hash": "18d2c957163159b2b82202409bf14898abf13ddc0d30afadea4f76e2d39451cc"
+    },
+    {
+      "start": "2026-12-26T06:18:21.344264+00:00",
+      "seconds": 9.522,
+      "answers": {
+        "video_20": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 16868,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 202,
+        "reasoning_output_tokens": 134
+      },
+      "prompt_hash": "48d4356fe7d3b645c83b5836ce0fba59ed9b5b8defc54a7fb271a59f553c45e2"
+    },
+    {
+      "start": "2026-12-26T06:18:24.944175+00:00",
+      "seconds": 6.866,
+      "answers": {
+        "video_21": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16442,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 106,
+        "reasoning_output_tokens": 38
+      },
+      "prompt_hash": "d2745ec0e92795de47388c672a9db60e086e710f6ce81a29dcdbceeacf5eabb0"
+    },
+    {
+      "start": "2026-12-26T06:18:26.785101+00:00",
+      "seconds": 7.181,
+      "answers": {
+        "video_22": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 16643,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_output_tokens": 51
+      },
+      "prompt_hash": "83d6c84070166ee91fef23c8b04718a2427f09c2d377acdeaca0c6c8dfbe06c4"
+    },
+    {
+      "start": "2026-12-26T06:18:27.490781+00:00",
+      "seconds": 7.657,
+      "answers": {
+        "video_23": {
+          "A06": 0,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 2
+        }
+      },
+      "usage": {
+        "input_tokens": 16391,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_output_tokens": 51
+      },
+      "prompt_hash": "7c54c4a6f6be1ab2a17e1e93cb19c91b4f989ae2c6fbb47d1687ae63b6173232"
+    },
+    {
+      "start": "2026-12-26T06:18:28.618844+00:00",
+      "seconds": 7.752,
+      "answers": {
+        "video_24": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 16599,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 158,
+        "reasoning_output_tokens": 90
+      },
+      "prompt_hash": "a9ffa05c9f1017eabab8fb3a4a89a4d23bcd4187552be2ee3df13c895b7ed818"
+    },
+    {
+      "start": "2026-12-26T06:18:30.881218+00:00",
+      "seconds": 7.98,
+      "answers": {
+        "video_25": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 1,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 16735,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 142,
+        "reasoning_output_tokens": 74
+      },
+      "prompt_hash": "c86b06e44fbff33e316736ef4a45d97abb772de8dcc9c297f7ab1a9413defe9c"
+    },
+    {
+      "start": "2026-12-26T06:18:31.822363+00:00",
+      "seconds": 9.052,
+      "answers": {
+        "video_26": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16770,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 164,
+        "reasoning_output_tokens": 96
+      },
+      "prompt_hash": "6467505148e6b2d2a111909eaa85876d4101a5c2154cfafa95f0488dbfd52064"
+    },
+    {
+      "start": "2026-12-26T06:18:33.978844+00:00",
+      "seconds": 7.349,
+      "answers": {
+        "video_27": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16962,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 137,
+        "reasoning_output_tokens": 69
+      },
+      "prompt_hash": "bdd8336a2bbcdc820a464b66a3beaec1ef6772005be4afa3497c4842ad747bfc"
+    },
+    {
+      "start": "2026-12-26T06:18:35.160770+00:00",
+      "seconds": 8.78,
+      "answers": {
+        "video_28": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 16772,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 149,
+        "reasoning_output_tokens": 81
+      },
+      "prompt_hash": "c5640ca526509ad801c21834361ca11c823e19c15fa5bf3e65ea58f1023263c9"
+    },
+    {
+      "start": "2026-12-26T06:18:36.385652+00:00",
+      "seconds": 7.554,
+      "answers": {
+        "video_29": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 14050,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 138,
+        "reasoning_output_tokens": 70
+      },
+      "prompt_hash": "bbd2a7078918b2c39924cd0fe4aa4e390fca5a1c4df7dc0a139ca818c91a1530"
+    },
+    {
+      "start": "2026-12-26T06:18:38.873704+00:00",
+      "seconds": 7.016,
+      "answers": {
+        "video_30": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 17354,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 113,
+        "reasoning_output_tokens": 45
+      },
+      "prompt_hash": "7b3838a5c97e797306fe3691dcbf38cc344665ed0d9976ee45ba9413f69c5a80"
+    },
+    {
+      "start": "2026-12-26T06:18:40.887188+00:00",
+      "seconds": 8.368,
+      "answers": {
+        "video_31": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16741,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 179,
+        "reasoning_output_tokens": 111
+      },
+      "prompt_hash": "f621e7dbadc6f8432ca4e781615ba794f910444c21835d386bee1e6b08ec70a3"
+    },
+    {
+      "start": "2026-12-26T06:18:41.342262+00:00",
+      "seconds": 8.374,
+      "answers": {
+        "video_32": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 16733,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 189,
+        "reasoning_output_tokens": 121
+      },
+      "prompt_hash": "0c8d27cc0c16382ba25271f4ebe5e3965808c9f20e8d0dd5cbb8cb4e54f4dee8"
+    },
+    {
+      "start": "2026-12-26T06:18:43.962583+00:00",
+      "seconds": 6.976,
+      "answers": {
+        "video_33": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 16824,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 111,
+        "reasoning_output_tokens": 43
+      },
+      "prompt_hash": "d779c717a22741f70cfa0bbb258a04b0f3687284896a43e8b71a6c67fe4047ed"
+    },
+    {
+      "start": "2026-12-26T06:18:43.963127+00:00",
+      "seconds": 8.021,
+      "answers": {
+        "video_34": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16498,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 114,
+        "reasoning_output_tokens": 46
+      },
+      "prompt_hash": "f8143f90cc5aa473f826d83492cac36e58fbb232be400bb0394c03a1a3d6eb38"
+    },
+    {
+      "start": "2026-12-26T06:18:45.905785+00:00",
+      "seconds": 7.521,
+      "answers": {
+        "video_35": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16867,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 152,
+        "reasoning_output_tokens": 84
+      },
+      "prompt_hash": "b4b68a0008d0490aea777be2497942d0d2b2cc4864d074c1d212022b5abb3239"
+    },
+    {
+      "start": "2026-12-26T06:18:49.269127+00:00",
+      "seconds": 7.705,
+      "answers": {
+        "video_36": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 16713,
+        "cached_input_tokens": 12160,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 151,
+        "reasoning_output_tokens": 83
+      },
+      "prompt_hash": "71b17a63223b11255321f08cc3280cb9cd5b619c93b944fa19461ffad4c7978c"
+    },
+    {
+      "start": "2026-12-26T06:18:49.731145+00:00",
+      "seconds": 7.913,
+      "answers": {
+        "video_37": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 18242,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 154,
+        "reasoning_output_tokens": 86
+      },
+      "prompt_hash": "07a0afdd0e257cf6a481f2f1f34e4aade6c3063d55cde91d6de3d873c5b1f7e8"
+    },
+    {
+      "start": "2026-12-26T06:18:50.955129+00:00",
+      "seconds": 7.198,
+      "answers": {
+        "video_38": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 16933,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 93,
+        "reasoning_output_tokens": 25
+      },
+      "prompt_hash": "48e6661c9ba821f444b0eed3c4f538bd7255a36fc3f413c9d309f55041ec2e97"
+    },
+    {
+      "start": "2026-12-26T06:18:51.996289+00:00",
+      "seconds": 7.271,
+      "answers": {
+        "video_39": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 17175,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 125,
+        "reasoning_output_tokens": 57
+      },
+      "prompt_hash": "cb75a66200290b19272ff666cd7b76e9221033922a1f3af5269aaa957e99cdce"
+    },
+    {
+      "start": "2026-12-26T06:18:53.437981+00:00",
+      "seconds": 10.319,
+      "answers": {
+        "video_40": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 1,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16390,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 239,
+        "reasoning_output_tokens": 171
+      },
+      "prompt_hash": "b8861655123d043bb5f160f2205ca9b1c9ae1d45e1372efc4bae35b4cee5a618"
+    },
+    {
+      "start": "2026-12-26T06:18:56.996583+00:00",
+      "seconds": 7.376,
+      "answers": {
+        "video_41": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 16516,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_output_tokens": 51
+      },
+      "prompt_hash": "b9a8e97a2566b8439b2e6542760f164de48627153ff1afb12d6db1fe55072360"
+    },
+    {
+      "start": "2026-12-26T06:18:57.656884+00:00",
+      "seconds": 8.116,
+      "answers": {
+        "video_42": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 16437,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 112,
+        "reasoning_output_tokens": 44
+      },
+      "prompt_hash": "f44519422df2fe739f45e9e175403479b81a486168214b768405cb63cc4fd7df"
+    },
+    {
+      "start": "2026-12-26T06:18:58.167547+00:00",
+      "seconds": 7.545,
+      "answers": {
+        "video_43": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 17646,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 142,
+        "reasoning_output_tokens": 74
+      },
+      "prompt_hash": "dc62b64bf87b9c1be37b2db99aada405b613df1fe9028b4623594103b11ccdaf"
+    },
+    {
+      "start": "2026-12-26T06:18:59.282648+00:00",
+      "seconds": 9.488,
+      "answers": {
+        "video_44": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 2
+        }
+      },
+      "usage": {
+        "input_tokens": 16376,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 216,
+        "reasoning_output_tokens": 148
+      },
+      "prompt_hash": "9ca7f188f15c6c017eb89e8b4bc5eab870a4bcd82cf560b12cb5c6d66fe6ebf6"
+    },
+    {
+      "start": "2026-12-26T06:19:03.775393+00:00",
+      "seconds": 8.089,
+      "answers": {
+        "video_45": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 16413,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 175,
+        "reasoning_output_tokens": 107
+      },
+      "prompt_hash": "a32b67ed0b0532a63bcee4d986ce042880cb2a415ba5a710f507ca9b54d421cf"
+    },
+    {
+      "start": "2026-12-26T06:19:04.392905+00:00",
+      "seconds": 7.471,
+      "answers": {
+        "video_46": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 16515,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 147,
+        "reasoning_output_tokens": 79
+      },
+      "prompt_hash": "0894b8e1ece9c2a936657e860a6672d7f8cd456c526d9f04b1c55cc95d5417c0"
+    },
+    {
+      "start": "2026-12-26T06:19:05.725538+00:00",
+      "seconds": 10.22,
+      "answers": {
+        "video_47": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 1,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 17671,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 264,
+        "reasoning_output_tokens": 196
+      },
+      "prompt_hash": "7a13be6164f704c8e98dd9682c3152a290c57aa20e1b6a5eaba15927de01f580"
+    },
+    {
+      "start": "2026-12-26T06:19:05.792605+00:00",
+      "seconds": 7.858,
+      "answers": {
+        "video_48": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 16630,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 150,
+        "reasoning_output_tokens": 82
+      },
+      "prompt_hash": "249418b78e72b26aaa13b8fd3120acf3b1be2572ec4aef80750d0b1e54ea592c"
+    },
+    {
+      "start": "2026-12-26T06:19:08.793852+00:00",
+      "seconds": 7.577,
+      "answers": {
+        "video_49": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 2
+        }
+      },
+      "usage": {
+        "input_tokens": 16287,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_output_tokens": 72
+      },
+      "prompt_hash": "7abbed1dfb37deae20273bbe22efde4489fc2383fe0c5eef0848cd19880d683d"
+    },
+    {
+      "start": "2026-12-26T06:19:11.882706+00:00",
+      "seconds": 7.854,
+      "answers": {
+        "video_50": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 0,
+          "V04": 2
+        }
+      },
+      "usage": {
+        "input_tokens": 16285,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 170,
+        "reasoning_output_tokens": 102
+      },
+      "prompt_hash": "3960b27057ae49b3880da3ff27a78c78dd27cf8a0c8e75c493cd2aa67e626a29"
+    }
+  ],
+  "waves": [
+    {
+      "n": 5,
+      "seconds": 9.21
+    },
+    {
+      "n": 45,
+      "seconds": 79.547
+    }
+  ],
+  "seconds": 88.757,
+  "cli": "codex-cli 0.180.0",
+  "header_hash": "30127648dc1817091f11b1f3716d8701479b4af8443f2174cc8c16e1671f871d",
+  "rules_hash": "8d2f159ded28c878bdd3547d4995dd1fe85d6a29830bb92ccc4686096d3e987e"
+}

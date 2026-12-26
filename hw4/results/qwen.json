@@ -1,0 +1,1967 @@
+{
+  "model": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+  "mmproj": "mmproj-Qwen3VL-4B-Instruct-F16.gguf",
+  "runtime": "llama.cpp b13718",
+  "gpu": "RTX 3060",
+  "temperature": 0,
+  "seed": 42,
+  "context": 8192,
+  "workers": 1,
+  "batch_size": 1,
+  "rules_hash": "8d2f159ded28c878bdd3547d4995dd1fe85d6a29830bb92ccc4686096d3e987e",
+  "header_hash": "d32171646af00700a3ad9276ab008e23c641df7806ef92383e190f92864d3be1",
+  "seconds": 229.409,
+  "requests": [
+    {
+      "start": "2026-12-26T05:46:04.270095+00:00",
+      "seconds": 3.822,
+      "answers": {
+        "video_01": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4411,
+        "total_tokens": 4511,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 4411,
+        "prompt_ms": 2525.126,
+        "prompt_per_token_ms": 0.5724611199274542,
+        "prompt_per_second": 1746.8435238479187,
+        "predicted_n": 100,
+        "predicted_ms": 1240.154,
+        "predicted_per_token_ms": 12.526808080808081,
+        "predicted_per_second": 79.8287954560482
+      },
+      "prompt_hash": "654576b83dc5c0bcee78539746cb0a549de0d72d05e7b4b8893199fa4db75bd0",
+      "image_hash": "e0ee1a18ced4d72bebcb2501914bbd0ce242729412cfc996d1b577898aa48c22"
+    },
+    {
+      "start": "2026-12-26T05:46:08.123141+00:00",
+      "seconds": 3.621,
+      "answers": {
+        "video_02": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3866,
+        "total_tokens": 3966,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3862,
+        "prompt_ms": 1928.952,
+        "prompt_per_token_ms": 0.49946970481615743,
+        "prompt_per_second": 2002.1234328277737,
+        "predicted_n": 100,
+        "predicted_ms": 1246.753,
+        "predicted_per_token_ms": 12.593464646464646,
+        "predicted_per_second": 79.40626571582342
+      },
+      "prompt_hash": "c9f3ee495d13df00b23c273528352228c3033dbeb4896e5390844e7d5b8064b4",
+      "image_hash": "a5a70268f0c8c1906a40e26008ce009ca0e6478bc26360858c3dbb57d06d013b"
+    },
+    {
+      "start": "2026-12-26T05:46:11.750743+00:00",
+      "seconds": 3.858,
+      "answers": {
+        "video_03": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4733,
+        "total_tokens": 4833,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4729,
+        "prompt_ms": 2238.09,
+        "prompt_per_token_ms": 0.473269190103616,
+        "prompt_per_second": 2112.9623920396407,
+        "predicted_n": 100,
+        "predicted_ms": 1239.623,
+        "predicted_per_token_ms": 12.521444444444445,
+        "predicted_per_second": 79.8629906027881
+      },
+      "prompt_hash": "8940e712b013ea60623b615f1d79b4fb407a85144dcb9d0c81cf180cf7064f32",
+      "image_hash": "32852af045f67313d38adc656eab86255a34ec5e1f9fea8fd164964113fd5c20"
+    },
+    {
+      "start": "2026-12-26T05:46:15.610080+00:00",
+      "seconds": 3.768,
+      "answers": {
+        "video_04": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 3,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4181,
+        "total_tokens": 4281,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4177,
+        "prompt_ms": 2031.755,
+        "prompt_per_token_ms": 0.48641489107014607,
+        "prompt_per_second": 2055.858112813799,
+        "predicted_n": 100,
+        "predicted_ms": 1259.789,
+        "predicted_per_token_ms": 12.725141414141413,
+        "predicted_per_second": 78.58458837154475
+      },
+      "prompt_hash": "6e166d2ebb38931cea511e17d62db569c928c3bd7164f534feb5ab069df0b96f",
+      "image_hash": "94d72441dceca8967773a5665c56075827f9545eb0386a9a4953e9100bc4b6e1"
+    },
+    {
+      "start": "2026-12-26T05:46:19.383728+00:00",
+      "seconds": 3.949,
+      "answers": {
+        "video_05": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 3,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4803,
+        "total_tokens": 4903,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4799,
+        "prompt_ms": 2257.951,
+        "prompt_per_token_ms": 0.4705044801000208,
+        "prompt_per_second": 2125.378274373536,
+        "predicted_n": 100,
+        "predicted_ms": 1257.726,
+        "predicted_per_token_ms": 12.70430303030303,
+        "predicted_per_second": 78.71348767537603
+      },
+      "prompt_hash": "8d76023adc2021f019b2373ffc1682b21bf0c17ad0f1b60850340d2d8a0412cb",
+      "image_hash": "dca3ede9d4c280bb20d99b3eb455df4db724ea46a4b155f398bdaa280188395b"
+    },
+    {
+      "start": "2026-12-26T05:46:23.341574+00:00",
+      "seconds": 4.07,
+      "answers": {
+        "video_06": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 5056,
+        "total_tokens": 5156,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 5052,
+        "prompt_ms": 2351.958,
+        "prompt_per_token_ms": 0.4655498812351544,
+        "prompt_per_second": 2147.997540772412,
+        "predicted_n": 100,
+        "predicted_ms": 1264.492,
+        "predicted_per_token_ms": 12.772646464646463,
+        "predicted_per_second": 78.29231027163478
+      },
+      "prompt_hash": "7fd030619b9039fdcf32c17376770a86b7826a5960a50984b00fa605d49f4f0a",
+      "image_hash": "253105833df8c442063f32c796742508124a67efebfd328ad693e148b3b576a9"
+    },
+    {
+      "start": "2026-12-26T05:46:27.419592+00:00",
+      "seconds": 4.173,
+      "answers": {
+        "video_07": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 5128,
+        "total_tokens": 5228,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 5124,
+        "prompt_ms": 2396.493,
+        "prompt_per_token_ms": 0.4676996487119438,
+        "prompt_per_second": 2138.124334183325,
+        "predicted_n": 100,
+        "predicted_ms": 1272.405,
+        "predicted_per_token_ms": 12.852575757575757,
+        "predicted_per_second": 77.80541572848269
+      },
+      "prompt_hash": "8cadbceedaa00af16aed3eab2a1aa75266a109adeac34a8b469cae7f94d513de",
+      "image_hash": "0a397e77942ddac5305db2533c19e6056ef2c8612e56398f45ced89764273c45"
+    },
+    {
+      "start": "2026-12-26T05:46:31.601019+00:00",
+      "seconds": 3.656,
+      "answers": {
+        "video_08": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3909,
+        "total_tokens": 4009,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3905,
+        "prompt_ms": 1941.893,
+        "prompt_per_token_ms": 0.49728373879641485,
+        "prompt_per_second": 2010.9243918176746,
+        "predicted_n": 100,
+        "predicted_ms": 1214.691,
+        "predicted_per_token_ms": 12.26960606060606,
+        "predicted_per_second": 81.5022092038222
+      },
+      "prompt_hash": "c3146329c700c5a91b6fd521ca9b16ec73a4df65f847a5ab8e2a228cf394eb41",
+      "image_hash": "8f263b2fa085ad6eef5053ca874042ae2238455e9f29a05875ec227a6027eecb"
+    },
+    {
+      "start": "2026-12-26T05:46:35.259432+00:00",
+      "seconds": 3.982,
+      "answers": {
+        "video_09": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4846,
+        "total_tokens": 4946,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4842,
+        "prompt_ms": 2279.628,
+        "prompt_per_token_ms": 0.4708029739776952,
+        "prompt_per_second": 2124.030762913949,
+        "predicted_n": 100,
+        "predicted_ms": 1260.111,
+        "predicted_per_token_ms": 12.728393939393941,
+        "predicted_per_second": 78.56450741244223
+      },
+      "prompt_hash": "30b0594dea8e90d4f48c13ad3ec02b9d197f74d40651f18d1802e58c7fcd9a14",
+      "image_hash": "b1638482c80c1f52e3e77761241f165bef778b6eb3816cdf69db69edb3a13eb6"
+    },
+    {
+      "start": "2026-12-26T05:46:39.249836+00:00",
+      "seconds": 4.025,
+      "answers": {
+        "video_10": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4670,
+        "total_tokens": 4770,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4666,
+        "prompt_ms": 2213.654,
+        "prompt_per_token_ms": 0.4744222031718817,
+        "prompt_per_second": 2107.827149138935,
+        "predicted_n": 100,
+        "predicted_ms": 1242.965,
+        "predicted_per_token_ms": 12.55520202020202,
+        "predicted_per_second": 79.64826040958515
+      },
+      "prompt_hash": "8b92de53bd76309f54331ebf3af00197c474e41ac4bc8f88530a2511baeed538",
+      "image_hash": "43022ea769cbf43f5e3aa64f5800faecd6ece39ed2010c18850383a01074af0d"
+    },
+    {
+      "start": "2026-12-26T05:46:43.283841+00:00",
+      "seconds": 3.873,
+      "answers": {
+        "video_11": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4292,
+        "total_tokens": 4392,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4288,
+        "prompt_ms": 2086.501,
+        "prompt_per_token_ms": 0.48659071828358214,
+        "prompt_per_second": 2055.115238382344,
+        "predicted_n": 100,
+        "predicted_ms": 1236.354,
+        "predicted_per_token_ms": 12.488424242424243,
+        "predicted_per_second": 80.07415351913772
+      },
+      "prompt_hash": "f406aca542ea2eb42c0835bd7eeb7c026559d165ec787bd2693c813cf6902f3d",
+      "image_hash": "4584545f6a91abd481f269b44a899a1e9a7c462234aa9fbc16714ad5a8b8bc20"
+    },
+    {
+      "start": "2026-12-26T05:46:47.159993+00:00",
+      "seconds": 3.622,
+      "answers": {
+        "video_12": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3951,
+        "total_tokens": 4051,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3947,
+        "prompt_ms": 1963.947,
+        "prompt_per_token_ms": 0.4975796807702052,
+        "prompt_per_second": 2009.728368433568,
+        "predicted_n": 100,
+        "predicted_ms": 1212.228,
+        "predicted_per_token_ms": 12.244727272727273,
+        "predicted_per_second": 81.66780506637365
+      },
+      "prompt_hash": "c5a0fb94b63f78e2fa28f04526b253b136de2c6733dd67b3e8cfca27e9cc1fa9",
+      "image_hash": "8767ec93103abc92190e01c6f027fe8217e0333be292b571ece250a4255ce382"
+    },
+    {
+      "start": "2026-12-26T05:46:50.792876+00:00",
+      "seconds": 3.841,
+      "answers": {
+        "video_13": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4179,
+        "total_tokens": 4279,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4175,
+        "prompt_ms": 2052.204,
+        "prompt_per_token_ms": 0.4915458682634731,
+        "prompt_per_second": 2034.3981397560863,
+        "predicted_n": 100,
+        "predicted_ms": 1274.433,
+        "predicted_per_token_ms": 12.873060606060607,
+        "predicted_per_second": 77.68160428990774
+      },
+      "prompt_hash": "9ded4d28cee23b49e41d3a88561ba5ee93554b2bb788759a02ce1cf251f7abb2",
+      "image_hash": "f0ddc42203a7663e406414e9c32ea4738d6920375e993bfd8420423e371e1c88"
+    },
+    {
+      "start": "2026-12-26T05:46:54.646333+00:00",
+      "seconds": 4.182,
+      "answers": {
+        "video_14": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4294,
+        "total_tokens": 4394,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4290,
+        "prompt_ms": 2106.685,
+        "prompt_per_token_ms": 0.4910687645687646,
+        "prompt_per_second": 2036.3746834481665,
+        "predicted_n": 100,
+        "predicted_ms": 1245.177,
+        "predicted_per_token_ms": 12.577545454545454,
+        "predicted_per_second": 79.5067689171901
+      },
+      "prompt_hash": "18b265db4dab671414a4c3fd1ae59071ae661be34f0f04eb1f877c51064be1a2",
+      "image_hash": "6dcfb760de77d6a63530d090811a24063479a86312c056864158d0a52ef83216"
+    },
+    {
+      "start": "2026-12-26T05:46:58.836351+00:00",
+      "seconds": 3.897,
+      "answers": {
+        "video_15": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 2
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4129,
+        "total_tokens": 4229,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4125,
+        "prompt_ms": 2049.521,
+        "prompt_per_token_ms": 0.4968535757575758,
+        "prompt_per_second": 2012.6653984028462,
+        "predicted_n": 100,
+        "predicted_ms": 1239.868,
+        "predicted_per_token_ms": 12.523919191919191,
+        "predicted_per_second": 79.84720954166089
+      },
+      "prompt_hash": "c11db891e1b907a769c84c0e5e9a147f3875ea961dc571bfd00d89c164b3f115",
+      "image_hash": "3bcf8da1788ab0bfc3fe2657d1ba500ace7c93d1fe4032837eec7e6cb8d6a0a2"
+    },
+    {
+      "start": "2026-12-26T05:47:02.739481+00:00",
+      "seconds": 4.29,
+      "answers": {
+        "video_16": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4622,
+        "total_tokens": 4722,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4618,
+        "prompt_ms": 2227.554,
+        "prompt_per_token_ms": 0.48236336076223474,
+        "prompt_per_second": 2073.1259489107783,
+        "predicted_n": 100,
+        "predicted_ms": 1257.291,
+        "predicted_per_token_ms": 12.69990909090909,
+        "predicted_per_second": 78.74072112184054
+      },
+      "prompt_hash": "5f7e79ef775e8d6c30ca9c75fa978476f41357a068dd1fe15600a862ede77b74",
+      "image_hash": "488e4fa2358d68e545a0a2aedc0f20fe1588b508e1435410147acb7a4f619570"
+    },
+    {
+      "start": "2026-12-26T05:47:07.040619+00:00",
+      "seconds": 4.196,
+      "answers": {
+        "video_17": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4595,
+        "total_tokens": 4695,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4591,
+        "prompt_ms": 2250.987,
+        "prompt_per_token_ms": 0.4903042910041385,
+        "prompt_per_second": 2039.5497619488694,
+        "predicted_n": 100,
+        "predicted_ms": 1252.161,
+        "predicted_per_token_ms": 12.648090909090909,
+        "predicted_per_second": 79.06331534043944
+      },
+      "prompt_hash": "3e3a6761f6b243678c21861c83cbe4f662883cf03c13c26a52e7e9c67619db3f",
+      "image_hash": "844d8912c7a7f415d540d8d684fc57e01b3990f00288a7933aa8b134fa010410"
+    },
+    {
+      "start": "2026-12-26T05:47:11.239455+00:00",
+      "seconds": 3.943,
+      "answers": {
+        "video_18": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3990,
+        "total_tokens": 4090,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3986,
+        "prompt_ms": 2035.452,
+        "prompt_per_token_ms": 0.5106502759658805,
+        "prompt_per_second": 1958.2873975903142,
+        "predicted_n": 100,
+        "predicted_ms": 1230.655,
+        "predicted_per_token_ms": 12.430858585858585,
+        "predicted_per_second": 80.44496629843457
+      },
+      "prompt_hash": "9c74112ce72cb0341f7af2e784a07e435c5e2b2a21297f48c5dc1a0518a528a6",
+      "image_hash": "fc7114ca25890a63dd60a7e5bac375ea6e2796112f20f67b59377a2e69d38a35"
+    },
+    {
+      "start": "2026-12-26T05:47:15.200361+00:00",
+      "seconds": 3.95,
+      "answers": {
+        "video_19": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4575,
+        "total_tokens": 4675,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4571,
+        "prompt_ms": 2199.462,
+        "prompt_per_token_ms": 0.4811774228833953,
+        "prompt_per_second": 2078.2354957712387,
+        "predicted_n": 100,
+        "predicted_ms": 1247.439,
+        "predicted_per_token_ms": 12.60039393939394,
+        "predicted_per_second": 79.36259809096877
+      },
+      "prompt_hash": "8570c02782f24f7d3f77a9cb16f7b3d20e79d2222e4510a40bf607a6d725be5f",
+      "image_hash": "8cb02fd652852494e81b668098322e9a713c776215a46aae4b1525d2a59b0a7b"
+    },
+    {
+      "start": "2026-12-26T05:47:19.163321+00:00",
+      "seconds": 3.965,
+      "answers": {
+        "video_20": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4496,
+        "total_tokens": 4596,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4492,
+        "prompt_ms": 2177.754,
+        "prompt_per_token_ms": 0.48480721282279604,
+        "prompt_per_second": 2062.675582274215,
+        "predicted_n": 100,
+        "predicted_ms": 1244.481,
+        "predicted_per_token_ms": 12.570515151515151,
+        "predicted_per_second": 79.55123461105474
+      },
+      "prompt_hash": "3d0b123cfa0da2ac931575af4471563212a0b34ca9472c0236327a0073e944eb",
+      "image_hash": "dc8e9f64c19705fb862aab64f68e86ea2407bb0235e2dcebed18f74e03f9a7e7"
+    },
+    {
+      "start": "2026-12-26T05:47:23.150830+00:00",
+      "seconds": 3.653,
+      "answers": {
+        "video_21": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3876,
+        "total_tokens": 3976,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3872,
+        "prompt_ms": 1941.585,
+        "prompt_per_token_ms": 0.5014424070247934,
+        "prompt_per_second": 1994.2469683274232,
+        "predicted_n": 100,
+        "predicted_ms": 1225.244,
+        "predicted_per_token_ms": 12.376202020202019,
+        "predicted_per_second": 80.80023244349697
+      },
+      "prompt_hash": "f7232989d83b02a334a357f99a246df4cced7de97441425b2203c6629ffe318f",
+      "image_hash": "47c41fc22d84b3c938dc19a9a6ac093746b2bc4fe7e53f2db5be34b83bbb34eb"
+    },
+    {
+      "start": "2026-12-26T05:47:26.819447+00:00",
+      "seconds": 3.823,
+      "answers": {
+        "video_22": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4176,
+        "total_tokens": 4276,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4172,
+        "prompt_ms": 2126.839,
+        "prompt_per_token_ms": 0.5097888302972196,
+        "prompt_per_second": 1961.5965289333137,
+        "predicted_n": 100,
+        "predicted_ms": 1228.643,
+        "predicted_per_token_ms": 12.410535353535353,
+        "predicted_per_second": 80.57670128751802
+      },
+      "prompt_hash": "7706ae61d5b1e3927fde88d55218815f9a2d3da700c2f8862cff57aaa260af53",
+      "image_hash": "65dadefae6f49e287613355f4f77966d09ce0565e6af47558e6f21bc3b2a9e18"
+    },
+    {
+      "start": "2026-12-26T05:47:30.666743+00:00",
+      "seconds": 3.616,
+      "answers": {
+        "video_23": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 2
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3805,
+        "total_tokens": 3905,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3801,
+        "prompt_ms": 1926.682,
+        "prompt_per_token_ms": 0.5068881873191265,
+        "prompt_per_second": 1972.8216695853287,
+        "predicted_n": 100,
+        "predicted_ms": 1221.047,
+        "predicted_per_token_ms": 12.333808080808081,
+        "predicted_per_second": 81.07796014404032
+      },
+      "prompt_hash": "0376a61d0237436aa77f5cb958c1881ea36707575ccd7707506e5279df5cb5af",
+      "image_hash": "68b7daf251218d694111c5f75b093f127df81d801b91401210f2f057950a1b53"
+    },
+    {
+      "start": "2026-12-26T05:47:34.314210+00:00",
+      "seconds": 3.762,
+      "answers": {
+        "video_24": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": null,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 99,
+        "prompt_tokens": 4104,
+        "total_tokens": 4203,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4100,
+        "prompt_ms": 2074.947,
+        "prompt_per_token_ms": 0.5060846341463415,
+        "prompt_per_second": 1975.954084610354,
+        "predicted_n": 99,
+        "predicted_ms": 1275.085,
+        "predicted_per_token_ms": 13.011071428571428,
+        "predicted_per_second": 76.85762125662211
+      },
+      "prompt_hash": "ce722662a72ab995672e453ae59e2c0b6b771468b0e4fcf176391cb3ecb1ba42",
+      "image_hash": "bef81932f0e270ba6b71ecc87c241180ab65a36138acc3b48964ca0acf0f29d0"
+    },
+    {
+      "start": "2026-12-26T05:47:38.091893+00:00",
+      "seconds": 3.806,
+      "answers": {
+        "video_25": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4289,
+        "total_tokens": 4389,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4285,
+        "prompt_ms": 2111.312,
+        "prompt_per_token_ms": 0.49272158693115514,
+        "prompt_per_second": 2029.5437149980676,
+        "predicted_n": 100,
+        "predicted_ms": 1237.556,
+        "predicted_per_token_ms": 12.500565656565657,
+        "predicted_per_second": 79.99637996179567
+      },
+      "prompt_hash": "ecd857aa94c62d0887e707713543d4c2617f58ee0ad1b9499c8b00fdd5b477a5",
+      "image_hash": "c480517e476d64eb1a70ff9aeeb4379db21187dd35939591eae229d865c2d59f"
+    },
+    {
+      "start": "2026-12-26T05:47:41.912582+00:00",
+      "seconds": 3.868,
+      "answers": {
+        "video_26": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4343,
+        "total_tokens": 4443,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4339,
+        "prompt_ms": 2123.194,
+        "prompt_per_token_ms": 0.48932795575017285,
+        "prompt_per_second": 2043.6191888258916,
+        "predicted_n": 100,
+        "predicted_ms": 1255.388,
+        "predicted_per_token_ms": 12.680686868686868,
+        "predicted_per_second": 78.86008150468223
+      },
+      "prompt_hash": "db89d557b04a3165bbfdd0f4c2a47c258fd5afe48dadd6f85180dea0754f2f66",
+      "image_hash": "6af33077369ad77afd442e98ed3948d406cbea9818139d6b8dcd6b88ac922cd4"
+    },
+    {
+      "start": "2026-12-26T05:47:45.795617+00:00",
+      "seconds": 3.991,
+      "answers": {
+        "video_27": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4649,
+        "total_tokens": 4749,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4645,
+        "prompt_ms": 2239.047,
+        "prompt_per_token_ms": 0.4820337997847148,
+        "prompt_per_second": 2074.543321332692,
+        "predicted_n": 100,
+        "predicted_ms": 1270.617,
+        "predicted_per_token_ms": 12.83451515151515,
+        "predicted_per_second": 77.9149027598403
+      },
+      "prompt_hash": "93075ed1fcea81f274dc073f801137a851806d3b0de158764e54dee6252c1307",
+      "image_hash": "245fafd43ac2dd17479841bc5130cf2782295f7f5ffd22f6e8a8435e896ee399"
+    },
+    {
+      "start": "2026-12-26T05:47:49.809562+00:00",
+      "seconds": 3.878,
+      "answers": {
+        "video_28": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4360,
+        "total_tokens": 4460,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4356,
+        "prompt_ms": 2127.793,
+        "prompt_per_token_ms": 0.48847405876951333,
+        "prompt_per_second": 2047.1916206134713,
+        "predicted_n": 100,
+        "predicted_ms": 1257.809,
+        "predicted_per_token_ms": 12.705141414141414,
+        "predicted_per_second": 78.70829354854355
+      },
+      "prompt_hash": "474c8102de3f916b7e2391e02c2c1379be24bad1f98cbe5b84a2d83f71cc206b",
+      "image_hash": "c1f35edbe313eca24521daf8fa206f032ca5e09005a5772967cea1c53cf418a7"
+    },
+    {
+      "start": "2026-12-26T05:47:53.711057+00:00",
+      "seconds": 3.868,
+      "answers": {
+        "video_29": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4403,
+        "total_tokens": 4503,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4399,
+        "prompt_ms": 2151.503,
+        "prompt_per_token_ms": 0.4890891111616277,
+        "prompt_per_second": 2044.6171815702787,
+        "predicted_n": 100,
+        "predicted_ms": 1256.547,
+        "predicted_per_token_ms": 12.69239393939394,
+        "predicted_per_second": 78.78734341015497
+      },
+      "prompt_hash": "96a1c3786bddcf46ee2b332c4659fd73130f388bbced227b4a19e2346c393561",
+      "image_hash": "8645be7d2a051ae86211bb107017da901c96868b4869a267b171a2fb4607b8f8"
+    },
+    {
+      "start": "2026-12-26T05:47:57.599612+00:00",
+      "seconds": 4.267,
+      "answers": {
+        "video_30": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 5227,
+        "total_tokens": 5327,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 5223,
+        "prompt_ms": 2457.759,
+        "prompt_per_token_ms": 0.4705646180356117,
+        "prompt_per_second": 2125.106652035452,
+        "predicted_n": 100,
+        "predicted_ms": 1323.581,
+        "predicted_per_token_ms": 13.36950505050505,
+        "predicted_per_second": 74.79708457585897
+      },
+      "prompt_hash": "c3540c7cac258e1635a6bc72942c08ac38f9aa1994a03a9afc87dbb8a9e23501",
+      "image_hash": "285de314623a2cee48be797042344f994097121821bc6aa8398f121dbf89a7be"
+    },
+    {
+      "start": "2026-12-26T05:48:01.879445+00:00",
+      "seconds": 18.665,
+      "answers": {
+        "video_31": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4307,
+        "total_tokens": 4407,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4303,
+        "prompt_ms": 2186.299,
+        "prompt_per_token_ms": 0.5080871485010457,
+        "prompt_per_second": 1968.166293814341,
+        "predicted_n": 100,
+        "predicted_ms": 1266.114,
+        "predicted_per_token_ms": 12.789030303030303,
+        "predicted_per_second": 78.19201114591577
+      },
+      "prompt_hash": "5d1b1caf97c8d7d02a3f0b4de0f33b1179142f75874d228a5941d767dd386120",
+      "image_hash": "29c4798d7d992555f44376538e29521984233028c8cd367ec6a3f74c00afbd80"
+    },
+    {
+      "start": "2026-12-26T05:48:20.564095+00:00",
+      "seconds": 4.22,
+      "answers": {
+        "video_32": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4293,
+        "total_tokens": 4393,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4289,
+        "prompt_ms": 2138.017,
+        "prompt_per_token_ms": 0.49848845884821635,
+        "prompt_per_second": 2006.0644980839722,
+        "predicted_n": 100,
+        "predicted_ms": 1240.571,
+        "predicted_per_token_ms": 12.531020202020201,
+        "predicted_per_second": 79.80196216097265
+      },
+      "prompt_hash": "1ed7242b3cd49df78e4d8ceb54eef349fbae1192e53d3a0a9ce1ee0e19e033d0",
+      "image_hash": "2c5944e0cf618577e4982fc4ff589eabb1271879990569da41e74400bf57f557"
+    },
+    {
+      "start": "2026-12-26T05:48:24.789433+00:00",
+      "seconds": 6.435,
+      "answers": {
+        "video_33": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4433,
+        "total_tokens": 4533,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4429,
+        "prompt_ms": 2441.869,
+        "prompt_per_token_ms": 0.5513364190562204,
+        "prompt_per_second": 1813.7746128068295,
+        "predicted_n": 100,
+        "predicted_ms": 2728.034,
+        "predicted_per_token_ms": 27.555898989898992,
+        "predicted_per_second": 36.2898702875404
+      },
+      "prompt_hash": "a4866154a83869910b2f36307808f8c3f2f8c8442d2daf6ef9dcf4225cfee25f",
+      "image_hash": "a83e091814267c9fc36a9711b3ac2b0c24baf09fa390666031db38b104bdeb91"
+    },
+    {
+      "start": "2026-12-26T05:48:31.248293+00:00",
+      "seconds": 12.236,
+      "answers": {
+        "video_34": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3950,
+        "total_tokens": 4050,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3946,
+        "prompt_ms": 3345.373,
+        "prompt_per_token_ms": 0.8477883933096807,
+        "prompt_per_second": 1179.5396208434754,
+        "predicted_n": 100,
+        "predicted_ms": 1736.815,
+        "predicted_per_token_ms": 17.54358585858586,
+        "predicted_per_second": 57.00088955933707
+      },
+      "prompt_hash": "dd0afb92218bf42bc69bbd9013a3a2f56da77d6b483940af40df6c0120a86c35",
+      "image_hash": "45327fb608d49f7d14fe4df9a136d9fcc2d6a1c1c170a99a510c026a4751dc7c"
+    },
+    {
+      "start": "2026-12-26T05:48:43.497237+00:00",
+      "seconds": 11.073,
+      "answers": {
+        "video_35": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4498,
+        "total_tokens": 4598,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4494,
+        "prompt_ms": 3058.466,
+        "prompt_per_token_ms": 0.6805665331553182,
+        "prompt_per_second": 1469.3640537445897,
+        "predicted_n": 100,
+        "predicted_ms": 1487.877,
+        "predicted_per_token_ms": 15.029060606060606,
+        "predicted_per_second": 66.53775816146093
+      },
+      "prompt_hash": "926cbc5dc4c9e30688bab2aa20442f302bcb1b5a66b8ec648b1acf047336a5bc",
+      "image_hash": "9566b8df509d67b2873f712704ae21fc646e5e21dbcc5116740173f5e0dd6c13"
+    },
+    {
+      "start": "2026-12-26T05:48:54.577720+00:00",
+      "seconds": 4.225,
+      "answers": {
+        "video_36": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4254,
+        "total_tokens": 4354,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4250,
+        "prompt_ms": 2176.78,
+        "prompt_per_token_ms": 0.5121835294117647,
+        "prompt_per_second": 1952.4251417230953,
+        "predicted_n": 100,
+        "predicted_ms": 1308.307,
+        "predicted_per_token_ms": 13.215222222222222,
+        "predicted_per_second": 75.67031285470459
+      },
+      "prompt_hash": "379d0dade2a3d0970c73cb0063fa2df3b2c3f84544ffada8a311745a6f39fca4",
+      "image_hash": "cc12a3d30787529ae82d32e4d86de112327367b491d259cb780b845a20a1c31b"
+    },
+    {
+      "start": "2026-12-26T05:48:58.809751+00:00",
+      "seconds": 4.876,
+      "answers": {
+        "video_37": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 6506,
+        "total_tokens": 6606,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 6502,
+        "prompt_ms": 2983.743,
+        "prompt_per_token_ms": 0.458896185788988,
+        "prompt_per_second": 2179.1421043970613,
+        "predicted_n": 100,
+        "predicted_ms": 1365.798,
+        "predicted_per_token_ms": 13.795939393939394,
+        "predicted_per_second": 72.48509662483032
+      },
+      "prompt_hash": "6e0cf1fdf087d48382a1e2f1b57e2a80c25fa59aac7840586641be2ebda53cfb",
+      "image_hash": "ac2f3b75b73ef53176fe4e2bcf701fb387302107dc9bce7a77559ceaee34a194"
+    },
+    {
+      "start": "2026-12-26T05:49:03.689510+00:00",
+      "seconds": 4.167,
+      "answers": {
+        "video_38": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4583,
+        "total_tokens": 4683,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4579,
+        "prompt_ms": 2213.724,
+        "prompt_per_token_ms": 0.4834514086044988,
+        "prompt_per_second": 2068.4602055179416,
+        "predicted_n": 100,
+        "predicted_ms": 1255.622,
+        "predicted_per_token_ms": 12.683050505050506,
+        "predicted_per_second": 78.84538499644
+      },
+      "prompt_hash": "2d5260e256b7b3122c3048323f1684e20a1cdc817e45422b5ee3972f0dd8e6c0",
+      "image_hash": "d865d907d6a4ddc36f67874d212146f6db34856a411123c35046eeb727272b46"
+    },
+    {
+      "start": "2026-12-26T05:49:07.859509+00:00",
+      "seconds": 4.147,
+      "answers": {
+        "video_39": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4931,
+        "total_tokens": 5031,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4927,
+        "prompt_ms": 2327.514,
+        "prompt_per_token_ms": 0.4723998376293891,
+        "prompt_per_second": 2116.850854602808,
+        "predicted_n": 100,
+        "predicted_ms": 1272.203,
+        "predicted_per_token_ms": 12.850535353535353,
+        "predicted_per_second": 77.81776964839732
+      },
+      "prompt_hash": "b78a8fef41ae659f8e55d078b4e22415c8277763c44bff8830b8bbe1697a8739",
+      "image_hash": "092592f913aacd6ffba5ee67f3f298472531e40e8f4b6f8cd717e7d459bbad5d"
+    },
+    {
+      "start": "2026-12-26T05:49:12.010291+00:00",
+      "seconds": 3.696,
+      "answers": {
+        "video_40": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3803,
+        "total_tokens": 3903,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3799,
+        "prompt_ms": 1935.046,
+        "prompt_per_token_ms": 0.5093566728086338,
+        "prompt_per_second": 1963.260821706564,
+        "predicted_n": 100,
+        "predicted_ms": 1226.05,
+        "predicted_per_token_ms": 12.384343434343434,
+        "predicted_per_second": 80.74711471799682
+      },
+      "prompt_hash": "32bc94a2d6cbf7691f262fbe42ebc692bbd6ff49ad1012a4547304a43b648552",
+      "image_hash": "f2c862e65550b2a549d331879c05782d54ba618244c7089c0b53e6eb7f47ccd8"
+    },
+    {
+      "start": "2026-12-26T05:49:15.711282+00:00",
+      "seconds": 3.66,
+      "answers": {
+        "video_41": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3979,
+        "total_tokens": 4079,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3975,
+        "prompt_ms": 2000.091,
+        "prompt_per_token_ms": 0.5031675471698113,
+        "prompt_per_second": 1987.409572864435,
+        "predicted_n": 100,
+        "predicted_ms": 1232.513,
+        "predicted_per_token_ms": 12.449626262626262,
+        "predicted_per_second": 80.32369638291848
+      },
+      "prompt_hash": "aea37365d6f8a96b2d334aa4b6b360ff3bc1a4b9e76cd204864549befdebb275",
+      "image_hash": "bffa7f6df432a13a59743591a086af24c2003c02f3b6a96f50e59c0903237119"
+    },
+    {
+      "start": "2026-12-26T05:49:19.378293+00:00",
+      "seconds": 3.658,
+      "answers": {
+        "video_42": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3861,
+        "total_tokens": 3961,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3857,
+        "prompt_ms": 1947.425,
+        "prompt_per_token_ms": 0.5049066632097485,
+        "prompt_per_second": 1980.564078205836,
+        "predicted_n": 100,
+        "predicted_ms": 1224.991,
+        "predicted_per_token_ms": 12.373646464646464,
+        "predicted_per_second": 80.81692028757762
+      },
+      "prompt_hash": "b1857998c9e69f7c550ca79d944c88c218802e42f95c291d447e43873fccc679",
+      "image_hash": "4cfce19fca6b163ecef593358c42bdf871175182ac5ed5fda6a3b75dbc9125e7"
+    },
+    {
+      "start": "2026-12-26T05:49:23.039698+00:00",
+      "seconds": 4.408,
+      "answers": {
+        "video_43": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 5661,
+        "total_tokens": 5761,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 5657,
+        "prompt_ms": 2619.235,
+        "prompt_per_token_ms": 0.4630077779741913,
+        "prompt_per_second": 2159.79093132155,
+        "predicted_n": 100,
+        "predicted_ms": 1305.737,
+        "predicted_per_token_ms": 13.189262626262627,
+        "predicted_per_second": 75.81924997147205
+      },
+      "prompt_hash": "791c8d90b7d9968c2e8ac4459e0ecbaac473c03157890fc3ef85398463a408dc",
+      "image_hash": "32f5ec44aaa9842b57196823b34242b98377640d05cb339ee6abc6c7b8b5fb97"
+    },
+    {
+      "start": "2026-12-26T05:49:27.449427+00:00",
+      "seconds": 3.829,
+      "answers": {
+        "video_44": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 2
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3778,
+        "total_tokens": 3878,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3774,
+        "prompt_ms": 1931.019,
+        "prompt_per_token_ms": 0.5116637519872814,
+        "prompt_per_second": 1954.408527311228,
+        "predicted_n": 100,
+        "predicted_ms": 1248.885,
+        "predicted_per_token_ms": 12.615,
+        "predicted_per_second": 79.27070947284979
+      },
+      "prompt_hash": "2de03f97c0342b1dfdd08fc5fa93330d41cd873c33a91ee4abeae5310282c9d5",
+      "image_hash": "3b21b9221f2e335ae0144e80c52d09045db75863f65441de0ccad8b87f44dd72"
+    },
+    {
+      "start": "2026-12-26T05:49:31.289380+00:00",
+      "seconds": 3.626,
+      "answers": {
+        "video_45": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3837,
+        "total_tokens": 3937,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3833,
+        "prompt_ms": 1948.639,
+        "prompt_per_token_ms": 0.5083848160709626,
+        "prompt_per_second": 1967.0139004710468,
+        "predicted_n": 100,
+        "predicted_ms": 1234.302,
+        "predicted_per_token_ms": 12.467696969696968,
+        "predicted_per_second": 80.20727504289874
+      },
+      "prompt_hash": "35c89b2b47b406625fb1bc7cd81368d548460e58ce7c691320f0296145327f68",
+      "image_hash": "0eddb5cbc92f5b0e6ac3068635794f4425178a65fbc8d84c43b7a8a1cd6d108d"
+    },
+    {
+      "start": "2026-12-26T05:49:34.919723+00:00",
+      "seconds": 3.666,
+      "answers": {
+        "video_46": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3990,
+        "total_tokens": 4090,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3986,
+        "prompt_ms": 2006.385,
+        "prompt_per_token_ms": 0.5033580030105369,
+        "prompt_per_second": 1986.6575956259642,
+        "predicted_n": 100,
+        "predicted_ms": 1226.741,
+        "predicted_per_token_ms": 12.391323232323233,
+        "predicted_per_second": 80.70163139570619
+      },
+      "prompt_hash": "5cafd534350bd9ffddc8a2f212b8c356f520c9d4b9fbe9081ba62cecf590ce48",
+      "image_hash": "ca09c64d3dd6a77842313451ef530185030416a418276174615c6d87e93d79a6"
+    },
+    {
+      "start": "2026-12-26T05:49:38.589765+00:00",
+      "seconds": 4.406,
+      "answers": {
+        "video_47": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 5693,
+        "total_tokens": 5793,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 5689,
+        "prompt_ms": 2627.484,
+        "prompt_per_token_ms": 0.4618534013007558,
+        "prompt_per_second": 2165.189207622197,
+        "predicted_n": 100,
+        "predicted_ms": 1312.444,
+        "predicted_per_token_ms": 13.257010101010101,
+        "predicted_per_second": 75.4317898516051
+      },
+      "prompt_hash": "6ee065cc3c026f2715133c6d5974b7617494ea2dbd0e9d3b7a7ee6511226a78b",
+      "image_hash": "391a2f8dfda00567df7b44601201146a39f1a3ed548024c4fc6f604d03270f82"
+    },
+    {
+      "start": "2026-12-26T05:49:43.005876+00:00",
+      "seconds": 3.918,
+      "answers": {
+        "video_48": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 4154,
+        "total_tokens": 4254,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 4150,
+        "prompt_ms": 2063.517,
+        "prompt_per_token_ms": 0.4972330120481927,
+        "prompt_per_second": 2011.1295424268374,
+        "predicted_n": 100,
+        "predicted_ms": 1233.818,
+        "predicted_per_token_ms": 12.462808080808081,
+        "predicted_per_second": 80.23873861460928
+      },
+      "prompt_hash": "a4c02822005634ac6cb324c927b7b357fc5d095bcdc13b128e2e59ee44173167",
+      "image_hash": "3d459f11f8eca426207418cb67b325c0f888c73048a02e7314f43767cf7b6bc5"
+    },
+    {
+      "start": "2026-12-26T05:49:46.929478+00:00",
+      "seconds": 3.645,
+      "answers": {
+        "video_49": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3646,
+        "total_tokens": 3746,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3642,
+        "prompt_ms": 1897.362,
+        "prompt_per_token_ms": 0.5209670510708402,
+        "prompt_per_second": 1919.5071894556759,
+        "predicted_n": 100,
+        "predicted_ms": 1241.893,
+        "predicted_per_token_ms": 12.544373737373737,
+        "predicted_per_second": 79.71701265729011
+      },
+      "prompt_hash": "19d0f17b336e43e173648330491722e8618e6630b551a1e40ff2082cc091236a",
+      "image_hash": "c2862c3e579ff15fd9edc60ae32d10683ba9b92f04c8433c99168f756e13fd87"
+    },
+    {
+      "start": "2026-12-26T05:49:50.579540+00:00",
+      "seconds": 3.638,
+      "answers": {
+        "video_50": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 3646,
+        "total_tokens": 3746,
+        "prompt_tokens_details": {
+          "cached_tokens": 4
+        }
+      },
+      "timings": {
+        "cache_n": 4,
+        "prompt_n": 3642,
+        "prompt_ms": 1885.327,
+        "prompt_per_token_ms": 0.5176625480505217,
+        "prompt_per_second": 1931.7603789687412,
+        "predicted_n": 100,
+        "predicted_ms": 1250.155,
+        "predicted_per_token_ms": 12.627828282828283,
+        "predicted_per_second": 79.19018041762821
+      },
+      "prompt_hash": "96266dd48e09cd4cdd7448b71dd458fcc1e0ed07914bcd96a5bf60b5b13a1428",
+      "image_hash": "37695cf830a4b778a67a35ad6e538a3659b435c5752f6c97bf6d5838f12c9bd5"
+    }
+  ],
+  "wall_seconds": 229.946
+}

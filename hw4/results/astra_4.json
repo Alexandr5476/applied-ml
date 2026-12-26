@@ -1,0 +1,1130 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "medium",
+  "workers": 5,
+  "batch_size": 4,
+  "requests": [
+    {
+      "start": "2026-12-26T06:24:47.677140+00:00",
+      "seconds": 99.724,
+      "answers": {
+        "video_01": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 1,
+          "F02": 1,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        },
+        "video_02": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 0
+        },
+        "video_03": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 1,
+          "F02": 0,
+          "H02": 1,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 0,
+          "V04": 3
+        },
+        "video_04": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 157193,
+        "cached_input_tokens": 121386,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 742,
+        "reasoning_output_tokens": 48
+      },
+      "prompt_hash": "1082117bf0461529eb4de0c4d43f2065d50aee0ed1aeed2c90506f3b9f2afbe2",
+      "media": {
+        "video_01": {
+          "pages": 3,
+          "frames": 21,
+          "audio": true,
+          "duration": 40.772
+        },
+        "video_02": {
+          "pages": 1,
+          "frames": 8,
+          "audio": true,
+          "duration": 15.603
+        },
+        "video_03": {
+          "pages": 3,
+          "frames": 32,
+          "audio": true,
+          "duration": 63.904
+        },
+        "video_04": {
+          "pages": 2,
+          "frames": 15,
+          "audio": true,
+          "duration": 28.2
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:24:47.678877+00:00",
+      "seconds": 141.807,
+      "answers": {
+        "video_05": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 3,
+          "F02": 1,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        },
+        "video_06": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        },
+        "video_07": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 0,
+          "V04": 3
+        },
+        "video_08": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 1,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 237602,
+        "cached_input_tokens": 195095,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 795,
+        "reasoning_output_tokens": 30
+      },
+      "prompt_hash": "81c623281e6cfc9c5bb997158142a353799b1990fd22638ab045c74b666642f3",
+      "media": {
+        "video_05": {
+          "pages": 3,
+          "frames": 31,
+          "audio": true,
+          "duration": 60.033
+        },
+        "video_06": {
+          "pages": 4,
+          "frames": 32,
+          "audio": true,
+          "duration": 62.067
+        },
+        "video_07": {
+          "pages": 4,
+          "frames": 45,
+          "audio": true,
+          "duration": 88.933
+        },
+        "video_08": {
+          "pages": 1,
+          "frames": 10,
+          "audio": true,
+          "duration": 19.933
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:24:47.677868+00:00",
+      "seconds": 99.65,
+      "answers": {
+        "video_09": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        },
+        "video_10": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        },
+        "video_11": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 2
+        },
+        "video_12": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 148505,
+        "cached_input_tokens": 113650,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 645,
+        "reasoning_output_tokens": 17
+      },
+      "prompt_hash": "f9adb942b343d0a66183f3d2a2ada62c50deaf35c7bfd0314e53055b36bc515f",
+      "media": {
+        "video_09": {
+          "pages": 4,
+          "frames": 33,
+          "audio": true,
+          "duration": 64.067
+        },
+        "video_10": {
+          "pages": 4,
+          "frames": 37,
+          "audio": true,
+          "duration": 73.14
+        },
+        "video_11": {
+          "pages": 3,
+          "frames": 19,
+          "audio": true,
+          "duration": 37.133
+        },
+        "video_12": {
+          "pages": 2,
+          "frames": 11,
+          "audio": true,
+          "duration": 21.133
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:24:47.677868+00:00",
+      "seconds": 120.186,
+      "answers": {
+        "video_13": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        },
+        "video_14": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        },
+        "video_15": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 0,
+          "V04": 2
+        },
+        "video_16": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 200809,
+        "cached_input_tokens": 166201,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 773,
+        "reasoning_output_tokens": 25
+      },
+      "prompt_hash": "a8ef67950395fade43b446d82139defe5544f4dcb5a2639696ff1163d2dbdc30",
+      "media": {
+        "video_13": {
+          "pages": 2,
+          "frames": 20,
+          "audio": true,
+          "duration": 38.845
+        },
+        "video_14": {
+          "pages": 3,
+          "frames": 19,
+          "audio": true,
+          "duration": 37.709
+        },
+        "video_15": {
+          "pages": 2,
+          "frames": 15,
+          "audio": true,
+          "duration": 28.234
+        },
+        "video_16": {
+          "pages": 3,
+          "frames": 23,
+          "audio": true,
+          "duration": 45.022
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:24:47.677868+00:00",
+      "seconds": 145.722,
+      "answers": {
+        "video_17": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        },
+        "video_18": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        },
+        "video_19": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 0,
+          "V04": 1
+        },
+        "video_20": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 263565,
+        "cached_input_tokens": 221938,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 887,
+        "reasoning_output_tokens": 63
+      },
+      "prompt_hash": "661fab37c9e1bd41860f01881eaf42974d42b5614955941653cd84c2d5918f50",
+      "media": {
+        "video_17": {
+          "pages": 6,
+          "frames": 44,
+          "audio": true,
+          "duration": 87.283
+        },
+        "video_18": {
+          "pages": 1,
+          "frames": 9,
+          "audio": true,
+          "duration": 17.917
+        },
+        "video_19": {
+          "pages": 4,
+          "frames": 35,
+          "audio": true,
+          "duration": 69.803
+        },
+        "video_20": {
+          "pages": 3,
+          "frames": 20,
+          "audio": true,
+          "duration": 39.2
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:27:13.504284+00:00",
+      "seconds": 83.488,
+      "answers": {
+        "video_21": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        },
+        "video_22": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        },
+        "video_23": {
+          "A06": 0,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 2
+        },
+        "video_24": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 115651,
+        "cached_input_tokens": 85128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 750,
+        "reasoning_output_tokens": 27
+      },
+      "prompt_hash": "c80ba89ed71fe5da7584f873d4734e34db885a36a2d2748443359dc5c334d145",
+      "media": {
+        "video_21": {
+          "pages": 2,
+          "frames": 9,
+          "audio": true,
+          "duration": 16.856
+        },
+        "video_22": {
+          "pages": 3,
+          "frames": 25,
+          "audio": true,
+          "duration": 49.367
+        },
+        "video_23": {
+          "pages": 1,
+          "frames": 5,
+          "audio": true,
+          "duration": 9.167
+        },
+        "video_24": {
+          "pages": 2,
+          "frames": 14,
+          "audio": true,
+          "duration": 27.676
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:27:13.500200+00:00",
+      "seconds": 117.835,
+      "answers": {
+        "video_25": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 1,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        },
+        "video_26": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        },
+        "video_27": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        },
+        "video_28": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 1,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 214308,
+        "cached_input_tokens": 178259,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 824,
+        "reasoning_output_tokens": 56
+      },
+      "prompt_hash": "1d1f796f7077ce1393d7279c2703a7809cc547ca0b5b5c1bb63b0584b301babd",
+      "media": {
+        "video_25": {
+          "pages": 2,
+          "frames": 14,
+          "audio": true,
+          "duration": 26.56
+        },
+        "video_26": {
+          "pages": 2,
+          "frames": 20,
+          "audio": true,
+          "duration": 38.614
+        },
+        "video_27": {
+          "pages": 3,
+          "frames": 26,
+          "audio": true,
+          "duration": 51.037
+        },
+        "video_28": {
+          "pages": 2,
+          "frames": 17,
+          "audio": true,
+          "duration": 33.018
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:27:13.503489+00:00",
+      "seconds": 129.964,
+      "answers": {
+        "video_29": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        },
+        "video_30": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 1,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        },
+        "video_31": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 1,
+          "V04": 1
+        },
+        "video_32": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 189896,
+        "cached_input_tokens": 151741,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 762,
+        "reasoning_output_tokens": 21
+      },
+      "prompt_hash": "722661e67bb8feccfff57b3b155578698a21aba963f1b59e5ed059d9288d2af3",
+      "media": {
+        "video_29": {
+          "pages": 3,
+          "frames": 23,
+          "audio": true,
+          "duration": 45.045
+        },
+        "video_30": {
+          "pages": 4,
+          "frames": 36,
+          "audio": true,
+          "duration": 70.31
+        },
+        "video_31": {
+          "pages": 2,
+          "frames": 17,
+          "audio": true,
+          "duration": 32.669
+        },
+        "video_32": {
+          "pages": 2,
+          "frames": 17,
+          "audio": true,
+          "duration": 33.367
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:27:13.501973+00:00",
+      "seconds": 123.967,
+      "answers": {
+        "video_33": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        },
+        "video_34": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        },
+        "video_35": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 1
+        },
+        "video_36": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 226217,
+        "cached_input_tokens": 187094,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 815,
+        "reasoning_output_tokens": 44
+      },
+      "prompt_hash": "81c5f823ad51bc334e3f3df160a125b15aa836ded0ba6ebf86317ab9ad70d1de",
+      "media": {
+        "video_33": {
+          "pages": 3,
+          "frames": 32,
+          "audio": true,
+          "duration": 62.583
+        },
+        "video_34": {
+          "pages": 2,
+          "frames": 11,
+          "audio": true,
+          "duration": 21.803
+        },
+        "video_35": {
+          "pages": 3,
+          "frames": 29,
+          "audio": true,
+          "duration": 56.433
+        },
+        "video_36": {
+          "pages": 3,
+          "frames": 29,
+          "audio": true,
+          "duration": 56.633
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:27:13.501419+00:00",
+      "seconds": 141.349,
+      "answers": {
+        "video_37": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 1,
+          "V04": 1
+        },
+        "video_38": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        },
+        "video_39": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 1,
+          "V04": 3
+        },
+        "video_40": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 377203,
+        "cached_input_tokens": 331395,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1163,
+        "reasoning_output_tokens": 51
+      },
+      "prompt_hash": "c642f789b3c67bda263d3a819578c710fff7d60d96a652141656cc263f1e4660",
+      "media": {
+        "video_37": {
+          "pages": 7,
+          "frames": 58,
+          "audio": true,
+          "duration": 115.9
+        },
+        "video_38": {
+          "pages": 3,
+          "frames": 30,
+          "audio": true,
+          "duration": 58.567
+        },
+        "video_39": {
+          "pages": 5,
+          "frames": 36,
+          "audio": true,
+          "duration": 70.8
+        },
+        "video_40": {
+          "pages": 1,
+          "frames": 6,
+          "audio": true,
+          "duration": 11.8
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:28:37.073237+00:00",
+      "seconds": 138.797,
+      "answers": {
+        "video_41": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        },
+        "video_42": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 0,
+          "V04": 1
+        },
+        "video_43": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 1,
+          "V04": 1
+        },
+        "video_44": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 2
+        }
+      },
+      "usage": {
+        "input_tokens": 186451,
+        "cached_input_tokens": 152298,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 789,
+        "reasoning_output_tokens": 48
+      },
+      "prompt_hash": "163ef882301d78c8da01896d88f498340041c968be760e9dd7184cca6ebfa043",
+      "media": {
+        "video_41": {
+          "pages": 1,
+          "frames": 7,
+          "audio": true,
+          "duration": 13.885
+        },
+        "video_42": {
+          "pages": 1,
+          "frames": 9,
+          "audio": true,
+          "duration": 17.3
+        },
+        "video_43": {
+          "pages": 5,
+          "frames": 45,
+          "audio": true,
+          "duration": 89.814
+        },
+        "video_44": {
+          "pages": 1,
+          "frames": 5,
+          "audio": true,
+          "duration": 9.967
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:29:11.397655+00:00",
+      "seconds": 165.679,
+      "answers": {
+        "video_45": {
+          "A06": 1,
+          "P02": 1,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 0,
+          "V05": 0,
+          "V04": 0
+        },
+        "video_46": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 0,
+          "H02": 0,
+          "H03": 0,
+          "V02": 1,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 0
+        },
+        "video_47": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 1,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 0,
+          "V05": 1,
+          "V04": 3
+        },
+        "video_48": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 2,
+          "F02": 1,
+          "H02": 1,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 3
+        }
+      },
+      "usage": {
+        "input_tokens": 180879,
+        "cached_input_tokens": 143053,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 910,
+        "reasoning_output_tokens": 31
+      },
+      "prompt_hash": "0e2f28c212f69e4f7bc8efdf1903ff804faa7a130978e9b853d798d9f588a75f",
+      "media": {
+        "video_45": {
+          "pages": 1,
+          "frames": 6,
+          "audio": true,
+          "duration": 10.433
+        },
+        "video_46": {
+          "pages": 1,
+          "frames": 10,
+          "audio": true,
+          "duration": 19.9
+        },
+        "video_47": {
+          "pages": 7,
+          "frames": 50,
+          "audio": true,
+          "duration": 99.428
+        },
+        "video_48": {
+          "pages": 2,
+          "frames": 14,
+          "audio": true,
+          "duration": 27.6
+        }
+      }
+    },
+    {
+      "start": "2026-12-26T06:29:17.546899+00:00",
+      "seconds": 38.214,
+      "answers": {
+        "video_49": {
+          "A06": 0,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 0,
+          "H03": 0,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 1,
+          "V04": 2
+        },
+        "video_50": {
+          "A06": 1,
+          "P02": 0,
+          "CTA": 0,
+          "F02": 1,
+          "H02": 0,
+          "H03": 1,
+          "V02": 0,
+          "ACT": 1,
+          "V05": 0,
+          "V04": 2
+        }
+      },
+      "usage": {
+        "input_tokens": 76411,
+        "cached_input_tokens": 53859,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 473,
+        "reasoning_output_tokens": 19
+      },
+      "prompt_hash": "63e5b33d2cd2ada027a16e55eb206cab0427ed474f0aa218072011eb595163c9",
+      "media": {
+        "video_49": {
+          "pages": 1,
+          "frames": 8,
+          "audio": true,
+          "duration": 15.532
+        },
+        "video_50": {
+          "pages": 1,
+          "frames": 9,
+          "audio": true,
+          "duration": 16.133
+        }
+      }
+    }
+  ],
+  "waves": [
+    {
+      "n": 5,
+      "seconds": 145.883
+    },
+    {
+      "n": 8,
+      "seconds": 283.72
+    }
+  ],
+  "seconds": 429.603,
+  "cli": "codex-cli 0.180.0",
+  "header_hash": "194d28c471cb63f0bab63285ace09ef83181b03e6d607e08b63dbc8591c75f83",
+  "rules_hash": "8d2f159ded28c878bdd3547d4995dd1fe85d6a29830bb92ccc4686096d3e987e"
+}
